@@ -1,0 +1,12 @@
+{
+  // Static-assets Cloudflare Worker for halalcheck.listedin.org
+  "name": "halalcheck",
+  "compatibility_date": "2026-12-01",
+  "assets": {
+    "directory": "./public",
+    "not_found_handling": "single-page-application"
+  },
+  "routes": [
+    { "pattern": "halalcheck.listedin.org", "custom_domain": true }
+  ]
+}
